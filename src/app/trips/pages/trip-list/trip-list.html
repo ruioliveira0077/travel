@@ -1,0 +1,20 @@
+<div class="trip-list">
+  <h2>As minhas viagens</h2>
+
+  <button (click)="newTrip()">Nova viagem</button>
+
+  <ul>
+    <li *ngFor="let trip of trips">
+      <div class="info">
+        <strong>{{ trip.name }}</strong>
+        <span>{{ trip.startDate }} → {{ trip.endDate }}</span>
+        <span>{{ trip.destination }}</span>
+      </div>
+
+      <div class="actions">
+        <button (click)="edit(trip.id!)">Editar</button>
+        <button (click)="remove(trip.id!)">Eliminar</button>
+      </div>
+    </li>
+  </ul>
+</div>

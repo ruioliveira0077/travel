@@ -1,0 +1,19 @@
+<div class="login-container">
+  <h2>Entrar</h2>
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+
+    <label>Email</label>
+    <input type="email" formControlName="email" />
+
+    <label>Password</label>
+    <input type="password" formControlName="password" />
+
+    <button type="submit">Entrar</button>
+
+    <!--<p class="error" *ngIf="errorMessage">{{ "sdd" }}</p> -->
+
+  </form>
+
+  <!--<a routerLink="/auth/register">Criar conta</a>-->
+</div>
